@@ -71,7 +71,16 @@ function App() {
       <header className="site-header">
         <div className="container nav-wrap">
           <a className="brand" href="#home" aria-label="Thomas Tadege Eshibel home">
-            <span className="brand-mark">TTE</span>
+            <span className="brand-mark">
+              <img
+                src="/images/thomas-profile.jpg"
+                alt=""
+                onError={(event) => {
+                  event.currentTarget.style.display = 'none'
+                }}
+              />
+              <span>TTE</span>
+            </span>
             <span className="brand-text">
               <strong>Thomas Tadege</strong>
               <small>Student developer</small>
@@ -132,9 +141,15 @@ function App() {
               <div className="portrait-frame">
                 <div className="orbital orbital-one" aria-hidden="true" />
                 <div className="orbital orbital-two" aria-hidden="true" />
-                <div className="portrait-fallback" aria-label="Thomas Tadege Eshibel profile mark">
-                  TTE
-                </div>
+                <img
+                  src="/images/thomas-profile.jpg"
+                  alt="Thomas Tadege Eshibel"
+                  onError={(event) => {
+                    event.currentTarget.style.display = 'none'
+                    event.currentTarget.parentElement.classList.add('fallback-visible')
+                  }}
+                />
+                <div className="portrait-fallback" aria-label="Thomas Tadege Eshibel profile mark">TTE</div>
               </div>
             </div>
           </div>
