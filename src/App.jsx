@@ -132,15 +132,7 @@ function App() {
               <div className="portrait-frame">
                 <div className="orbital orbital-one" aria-hidden="true" />
                 <div className="orbital orbital-two" aria-hidden="true" />
-                <img
-                  src="/images/thomas-profile.jpg"
-                  alt="Thomas Tadege Eshibel"
-                  onError={(event) => {
-                    event.currentTarget.style.display = 'none'
-                    event.currentTarget.parentElement.classList.add('fallback-visible')
-                  }}
-                />
-                <div className="portrait-fallback" aria-label="Thomas Tadege Eshibel initial badge">
+                <div className="portrait-fallback" aria-label="Thomas Tadege Eshibel profile mark">
                   TTE
                 </div>
               </div>

@@ -280,17 +280,13 @@
 .portrait-fallback {
   position: absolute;
   inset: 0;
-  display: none;
+  display: grid;
   place-items: center;
   font-size: clamp(2.5rem, 5vw, 4rem);
   font-weight: 700;
   letter-spacing: 0.16em;
   color: #e2e8f0;
   background: linear-gradient(135deg, rgba(15, 23, 42, 0.9), rgba(71, 85, 105, 0.8));
-}
-
-.portrait-frame.fallback-visible .portrait-fallback {
-  display: grid;
 }
 
 .orbital {
