@@ -63,6 +63,11 @@ function App() {
 
     setErrors({})
     setSubmitted(true)
+    const subject = encodeURIComponent(`Portfolio message from ${form.name.trim()}`)
+    const body = encodeURIComponent(
+      `Name: ${form.name.trim()}\nEmail: ${form.email.trim()}\n\n${form.message.trim()}`,
+    )
+    window.location.href = `mailto:${site.email}?subject=${subject}&body=${body}`
     setForm(defaultForm)
   }
 
@@ -137,6 +142,21 @@ function App() {
               </div>
             </div>
 
+            <div className="hero-visual">
+              <div className="portrait-frame">
+                <span className="orbital orbital-one" aria-hidden="true" />
+                <span className="orbital orbital-two" aria-hidden="true" />
+                <img
+                  src="/images/thomas-profile.jpg"
+                  alt={`${site.name} portrait`}
+                  onError={(event) => {
+                    event.currentTarget.style.display = 'none'
+                    event.currentTarget.parentElement.classList.add('fallback-visible')
+                  }}
+                />
+                <span className="portrait-fallback" aria-hidden="true">TTE</span>
+              </div>
+            </div>
           </div>
         </section>
 
@@ -438,7 +458,7 @@ function App() {
                 Send Message
               </button>
 
-              {submitted && <p className="success-message">Your message has been prepared successfully. Use the email address above to send it.</p>}
+              {submitted && <p className="success-message">Your email app is opening with your message ready to send.</p>}
             </form>
           </div>
         </section>
