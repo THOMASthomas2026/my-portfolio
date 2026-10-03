@@ -1,14 +1,11 @@
+﻿@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap");
+
 :root {
-  font-family: Inter, 'Segoe UI', sans-serif;
-  line-height: 1.5;
-  font-weight: 400;
-  color: #e2e8f0;
-  background: #050b14;
+  font-family: "DM Sans", Arial, sans-serif;
+  color: #172033;
+  background: #f7f8fb;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  color-scheme: dark;
 }
 
 * {
@@ -22,24 +19,17 @@ html {
 body {
   margin: 0;
   min-width: 320px;
-  min-height: 100vh;
-  background: #050b14;
-  color: #e2e8f0;
 }
 
-img {
-  max-width: 100%;
-  display: block;
-}
-
-#root {
-  min-height: 100vh;
-}
-
-a, button, input, textarea {
+button,
+a {
   font: inherit;
 }
 
-h1, h2, h3, h4, p {
-  margin-top: 0;
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
 }

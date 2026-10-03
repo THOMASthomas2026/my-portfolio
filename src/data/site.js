@@ -1,175 +1,218 @@
-export const site = {
-  name: 'Thomas Tadege Eshibel',
-  title: 'Aspiring Full-Stack Developer & Space Science Student',
-  school: 'Shaggar Institute of Technology',
-  email: 'thomas.t.eshibel@gmail.com',
-  github: 'https://github.com/THOMASthomas2026',
-  githubUser: 'THOMASthomas2026',
-  linkedin: null,
-  location: 'Sergina Kebele, Merhabete Wereda, North Shewa',
-  tagline: 'Building with code. Exploring with science. Solving real problems.',
-  heroText:
-    'I am a student developer interested in using programming, science, and technology to solve meaningful real-world problems.',
-  story:
-    'I am a student at Shaggar Institute of Technology, moving from my first year into my second year in Space Science. I am motivated by programming and by the idea that technology can solve practical problems in the real world, especially for rural communities.',
+﻿export const site = {
+  name: "Thomas Tadege Eshibel",
+  shortName: "Thomas Tadege",
+  title: "Aspiring Full-Stack Developer & Space Science Student",
+  school: "Shaggar Institute of Technology",
+  department: "Space Science",
+  email: "thomas.t.eshibel@gmail.com",
+  github: "https://github.com/THOMASthomas2026",
+  githubUser: "THOMASthomas2026",
+  telegram: "@saintgebrel",
+  telegramUrl: "https://t.me/saintgebrel",
+  location: "Merhabete Wereda, North Shewa, Ethiopia",
+  tagline: "Building with code. Exploring with science. Solving real problems.",
   vision:
-    'I want to become a strong Full-Stack Developer while continuing to study Space Science and combine software, engineering, and scientific thinking to build useful technology.',
-  navItems: [
-    { label: 'Home', href: '#home' },
-    { label: 'About', href: '#about' },
-    { label: 'Skills', href: '#skills' },
-    { label: 'Projects', href: '#projects' },
-    { label: 'Academic', href: '#academic' },
-    { label: 'Journey', href: '#journey' },
-    { label: 'Vision', href: '#vision' },
-    { label: 'Contact', href: '#contact' },
-  ],
+    "To become a strong Full-Stack Developer while continuing to grow in Space Science and scientific problem solving, combining software, engineering, mathematics, physics, and space-related applications."
 };
 
-export const skills = [
-  {
-    category: 'Web',
-    items: ['HTML', 'CSS', 'JavaScript'],
-  },
-  {
-    category: 'Programming',
-    items: ['Python'],
-  },
-  {
-    category: 'Data',
-    items: ['SQL', 'Databases'],
-  },
-  {
-    category: 'Web Fundamentals',
-    items: ['HTTP', 'APIs'],
-  },
-  {
-    category: 'Tools',
-    items: ['Git', 'GitHub'],
-  },
+export const navItems = [
+  { label: "Home", path: "/" },
+  { label: "About", path: "/about" },
+  { label: "Journey", path: "/journey" },
+  { label: "Academic", path: "/academic" },
+  { label: "Skills", path: "/skills" },
+  { label: "Projects", path: "/projects" },
+  { label: "Vision", path: "/vision" },
+  { label: "Contact", path: "/contact" }
 ];
 
-export const featuredProject = {
-  title: 'School Management & Digital Roster Platform',
-  description:
-    'A school management platform designed to manage students, teachers, classes, subjects, digital rosters, attendance, grades, and user access from one web application.',
-  status: 'Live — Under Testing',
-  detailStatus: 'Currently deployed and undergoing live testing and continuous improvement.',
-  technologies: ['FastAPI', 'SQLAlchemy', 'SQLite', 'JavaScript', 'HTML', 'CSS'],
-  problem:
-    'A school needs a single, organized system to manage everyday academic information without relying on scattered paper records and disconnected tasks.',
-  solution:
-    'The project brings the main school operations into a unified digital workflow so students, teachers, classes, subjects, attendance, and grading information can be handled more consistently in one place.',
-  keyFeatures: [
-    'Student and teacher management',
-    'Class and subject organization',
-    'Digital roster and attendance tracking',
-    'Academic result handling',
-    'Role-based access and school records management',
-  ],
-  whatLearned:
-    'I strengthened my understanding of organizing a larger project, building practical application logic, and improving how a system connects user workflows to real operational needs.',
-  futureImprovements: [
-    'Improve the dashboard and reporting flow',
-    'Refine the user experience for repeated school operations',
-    'Expand the system with more structured academic workflows',
-  ],
-};
-
-export const pythonProjects = [
+export const projects = [
   {
-    title: 'Quiz App',
-    type: 'Terminal / command-line Python application',
-    level: 'Python foundation through error handling',
+    title: "Thomas Tadege Personal Portfolio",
+    type: "Personal Project",
     description:
-      'A learning-focused Python project built around user input, logic, conditions, loops, functions, and error handling.',
-    status: 'Learning Project',
-    technologies: ['Python'],
+      "A professional portfolio designed to present my academic background, technical development, practical projects, interests, and future direction. It serves as a central place for scholarship opportunities, mentors, collaborators, and people interested in my work.",
+    problem:
+      "I needed a professional way to communicate who I am, what I have learned, what I have built, and where I am going.",
+    approach:
+      "I designed the portfolio around my real academic journey and project experience instead of presenting only a list of programming skills.",
+    technologies: ["React", "Vite", "JavaScript", "HTML", "CSS"],
+    live: "https://my-portfolio-ahj.pages.dev/?plain=1",
+    learned:
+      "Professional communication, frontend development, responsive design, project presentation, and organizing technical experience into a clear story."
   },
   {
-    title: 'Expense Tracker',
-    type: 'Terminal / command-line Python application',
-    level: 'Python foundation through error handling',
+    title: "Getaw Professional Website",
+    type: "Professional Website + Admin Platform",
     description:
-      'A practical learning project for building logic, handling input, working through conditions, and improving Python problem-solving habits.',
-    status: 'Learning Project',
-    technologies: ['Python'],
+      "A professional public website together with a separate administrative platform for managing and updating content.",
+    problem:
+      "A professional public presence needs to remain useful after the initial website is created. Content such as news, documents, photographs, and other information may need to change over time.",
+    approach:
+      "I separated the public-facing experience from the administrative side so that content can be managed without redesigning the public website every time.",
+    technologies: ["HTML", "CSS", "JavaScript", "Web Development"],
+    publicUrl: "https://getaw-website.estifanos821.workers.dev/",
+    adminUrl: "https://getaw-website.estifanos821.workers.dev/admin/",
+    learned:
+      "Public/admin separation, practical interface design, content management thinking, and building systems for real users."
   },
   {
-    title: 'Calculator',
-    type: 'Terminal / command-line Python application',
-    level: 'Python foundation through error handling',
+    title: "Eliyas Professional Website",
+    type: "Professional Website + Admin Platform",
     description:
-      'A simple project focused on core Python fundamentals and reliable handling of user input and program flow.',
-    status: 'Learning Project',
-    technologies: ['Python'],
+      "A professional digital platform consisting of a public website and a separate administration area for managing website content.",
+    problem:
+      "A professional website should provide clear information to visitors while also allowing authorized people to maintain its content.",
+    approach:
+      "I developed a public interface and an administrative platform as two connected parts of the same system.",
+    technologies: ["HTML", "CSS", "JavaScript", "Web Development"],
+    publicUrl: "https://eliyas-website.estifanos821.workers.dev/",
+    adminUrl: "https://eliyas-website.estifanos821.workers.dev/admin/",
+    learned:
+      "Thinking beyond static pages, designing workflows, separating user-facing and management functions, and building practical digital platforms."
   },
-];
-
-export const academicProjects = [
   {
-    title: 'Addis Ababa Traffic Light Optimization',
-    area: 'Calculus',
+    title: "Derese Portfolio & Academic Teaching Hub",
+    type: "Portfolio + Educational Platform",
     description:
-      'A group academic project exploring how calculus and mathematical reasoning can be applied to traffic-light optimization.',
+      "A professional portfolio connected with an academic teaching platform. The teaching hub includes a Teaching Assistant AI and modules for Dashboard, Roster, My Students, My Class, Progress, Setting, My Profile, Teaching Assistant, My Notes, and My Resources.",
+    problem:
+      "A teacher's digital presence can go beyond a simple profile. Teaching information, student organization, resources, notes, and academic assistance can be brought into one connected environment.",
+    approach:
+      "I developed a portfolio for public presentation and an academic teaching hub focused on practical teaching workflows.",
+    technologies: ["HTML", "CSS", "JavaScript", "AI-assisted development"],
+    publicUrl: "https://derese-getaneh-woldemariam-portfolio.estifanos821.workers.dev/",
+    hubUrl: "https://mr-derese-academic-teaching-hub.estifanos821.workers.dev/",
+    learned:
+      "Application structure, user workflows, educational technology, data consistency, interface design, and the difference between making an interface and building a dependable system."
   },
   {
-    title: 'Shaggar Institute of Technology Tablet Battery Life Optimization',
-    area: 'Calculus',
+    title: "FUTURE_ACADEMY",
+    type: "School Management & Digital Roster System",
     description:
-      'A group academic project exploring mathematical approaches to tablet battery-life optimization.',
+      "A single-school management and digital roster system developed to organize important school operations through a connected web application.",
+    problem:
+      "School information can become difficult to manage when student records, teachers, classes, subjects, attendance, assessments, results, and rosters are handled separately.",
+    approach:
+      "I designed the system around connected academic relationships: Academic Year, Semester, Enrollment, Teacher Assignment, Assessment, Result, and Attendance.",
+    technologies: [
+      "React / JavaScript",
+      "HTML",
+      "CSS",
+      "FastAPI",
+      "REST API",
+      "SQLAlchemy",
+      "PostgreSQL",
+      "SQLite",
+      "Git",
+      "GitHub"
+    ],
+    live: "https://future-academy-dvgn.onrender.com",
+    details: [
+      "Role-based system with super_admin, school_manager, teacher, and student roles.",
+      "Student and teacher management.",
+      "Classes and subjects.",
+      "Digital roster.",
+      "Enrollment and teacher assignment.",
+      "Attendance management.",
+      "Assessment and result handling.",
+      "Academic year and semester structure.",
+      "PostgreSQL for the deployed version.",
+      "SQLite for development and local/offline use.",
+      "Local offline presentation and emergency version maintained separately."
+    ],
+    learned:
+      "This project pushed me from building individual pages toward thinking about complete software systems: requirements, architecture, APIs, databases, authentication, relationships between data, testing, deployment, reliability, and recovery."
   },
   {
-    title: 'Engine Analysis & Carnot Engine Comparison',
-    area: 'Physics',
+    title: "Python Quiz App",
+    type: "Python Learning Project",
     description:
-      'A group academic project exploring engine principles and comparing engine behavior and concepts with the Carnot engine.',
+      "A command-line quiz application created while learning Python programming fundamentals.",
+    problem:
+      "I wanted a practical way to understand program flow instead of learning Python only through isolated syntax examples.",
+    approach:
+      "I used user input, conditions, loops, functions, and error handling to create an interactive quiz.",
+    technologies: ["Python"],
+    learned:
+      "Input handling, conditions, loops, functions, program flow, and basic error handling."
   },
   {
-    title: 'Food Waste Management',
-    area: 'Introduction to Engineering',
+    title: "Python Expense Tracker",
+    type: "Python Learning Project",
     description:
-      'A group academic project exploring engineering approaches to food-waste management and connecting engineering thinking to practical community problems.',
-  },
-];
-
-export const journey = [
-  {
-    stage: 'Foundation',
-    title: 'Learning programming fundamentals',
-  },
-  {
-    stage: 'First Year',
-    title: 'Exploring programming, calculus, physics, and engineering',
+      "A command-line application for recording and processing expenses.",
+    problem:
+      "I wanted to practice turning a simple real-life problem into a structured program.",
+    approach:
+      "I designed input and processing logic that allows expense information to be entered and handled programmatically.",
+    technologies: ["Python"],
+    learned:
+      "Data processing, conditions, functions, input handling, program structure, and problem decomposition."
   },
   {
-    stage: 'Current',
-    title: 'Building larger software projects and improving technical skills',
+    title: "Python Calculator",
+    type: "Python Learning Project",
+    description:
+      "A basic calculator created to strengthen programming fundamentals and understand program flow.",
+    problem:
+      "I wanted to practice handling user input and mathematical operations through code.",
+    approach:
+      "The program receives values and operations, processes them, and handles invalid input cases.",
+    technologies: ["Python"],
+    learned:
+      "Variables, operators, functions, input handling, conditions, and error handling."
   },
   {
-    stage: 'Next',
-    title: 'Developing stronger full-stack skills',
+    title: "Addis Ababa Traffic Light Optimization",
+    type: "Academic Engineering Project",
+    description:
+      "A group academic project exploring the optimal placement and operation of traffic lights on Addis Ababa's new corridor roads.",
+    problem:
+      "Traffic signals influence vehicle movement, waiting time, congestion, and road efficiency.",
+    approach:
+      "The project applies calculus and mathematical reasoning to think about traffic-light placement and optimization.",
+    technologies: ["Calculus", "Mathematical Modeling", "Engineering Analysis"],
+    learned:
+      "How mathematical concepts can be connected to real engineering and transportation problems."
   },
   {
-    stage: 'Future',
-    title: 'Combining software, science, engineering, and space science',
+    title: "SIT Tablet Battery Life Optimization",
+    type: "Academic Engineering Project",
+    description:
+      "A group project exploring mathematical approaches to tablet battery-life optimization.",
+    problem:
+      "Battery consumption changes depending on usage, processing, display activity, and other factors.",
+    approach:
+      "The project connects calculus and optimization concepts with practical device behavior.",
+    technologies: ["Calculus", "Optimization", "Engineering Analysis"],
+    learned:
+      "Applying mathematical reasoning to technology-related problems."
   },
-];
-
-export const problemAreas = [
-  'Crop storage',
-  'Food waste',
-  'Cleaner cooking',
-  'Rural technology',
-  'Education technology',
-  'Scientific computing',
-  'Engineering problems',
-  'Space science',
-];
-
-export const visionPoints = [
-  'Today: Student + programming learner',
-  'Next: Full-Stack Developer',
-  'Long term: Software + science + engineering',
-  'Dream: Space science / NASA scientist',
+  {
+    title: "Engine Analysis & Carnot Engine Comparison",
+    type: "Physics Academic Project",
+    description:
+      "A group physics project studying engine principles and comparing practical engine behavior with the Carnot engine model.",
+    problem:
+      "Understanding thermodynamic efficiency requires connecting theoretical models with practical engine behavior.",
+    approach:
+      "The project examined engine operation and used the Carnot engine as a theoretical reference for efficiency.",
+    technologies: ["Physics", "Thermodynamics", "Engineering Analysis"],
+    learned:
+      "Thermodynamic reasoning, comparison of theoretical and practical systems, and scientific communication."
+  },
+  {
+    title: "Food Waste Management",
+    type: "Introduction to Engineering Project",
+    description:
+      "A group engineering project focused on practical approaches to reducing and managing food waste.",
+    problem:
+      "Food waste is both an environmental and community problem, requiring practical systems rather than only awareness.",
+    approach:
+      "The project examined the problem from an engineering perspective and explored possible practical solutions.",
+    technologies: ["Engineering Design", "Problem Solving", "Systems Thinking"],
+    learned:
+      "Problem identification, engineering thinking, teamwork, and connecting classroom learning with community problems."
+  }
 ];
