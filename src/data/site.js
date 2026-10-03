@@ -37,7 +37,7 @@ export const projects = [
     approach:
       "I designed the portfolio around my real academic journey and project experience instead of presenting only a list of programming skills.",
     technologies: ["React", "Vite", "JavaScript", "HTML", "CSS"],
-    live: "https://my-portfolio-ahj.pages.dev/?plain=1",
+    live: "https://thomi.pages.dev",
     learned:
       "Professional communication, frontend development, responsive design, project presentation, and organizing technical experience into a clear story."
   },
@@ -216,3 +216,4 @@ export const projects = [
       "Problem identification, engineering thinking, teamwork, and connecting classroom learning with community problems."
   }
 ];
+
