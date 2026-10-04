@@ -44,6 +44,7 @@ export const projects = [
   {
     title: "Getaw Professional Website",
     type: "Professional Website + Admin Platform",
+    for: "Merhabete Woreda Administrator",
     description:
       "A professional public website together with a separate administrative platform for managing and updating content.",
     problem:
@@ -59,6 +60,7 @@ export const projects = [
   {
     title: "Eliyas Professional Website",
     type: "Professional Website + Admin Platform",
+    for: "Leader of North Shewa Prosperity",
     description:
       "A professional digital platform consisting of a public website and a separate administration area for managing website content.",
     problem:
@@ -74,6 +76,7 @@ export const projects = [
   {
     title: "Derese Portfolio & Academic Teaching Hub",
     type: "Portfolio + Educational Platform",
+    for: "English Teacher - DBU Boarding School",
     description:
       "A professional portfolio connected with an academic teaching platform. The teaching hub includes a Teaching Assistant AI and modules for Dashboard, Roster, My Students, My Class, Progress, Setting, My Profile, Teaching Assistant, My Notes, and My Resources.",
     problem:
@@ -89,6 +92,7 @@ export const projects = [
   {
     title: "Hailu Academic Teaching Hub",
     type: "Professional Teaching & Student Management Platform",
+    for: "English Teacher - Alemketema Secondary School, Merhabete",
     description:
       "A dedicated academic teaching platform developed for an English teacher at Alemketema Secondary School, Merhabete. The platform provides a structured digital workspace for managing students, classes, assessments, marks, lessons, teaching resources, notes, and academic support.",
     problem:
@@ -102,6 +106,7 @@ export const projects = [
   },  {
     title: "FUTURE_ACADEMY",
     type: "School Management & Digital Roster System",
+    for: "Future Academy",
     description:
       "A single-school management and digital roster system developed to organize important school operations through a connected web application.",
     problem:

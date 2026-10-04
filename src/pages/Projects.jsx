@@ -1,4 +1,4 @@
-﻿import React, { useState } from "react";
+import React, { useState } from "react";
 import { projects } from "../data/site";
 
 function ProjectCard({ project }) {
@@ -8,6 +8,7 @@ function ProjectCard({ project }) {
     <article className="project-card">
       <div className="project-head">
         <span className="project-type">{project.type}</span>
+        {project.for && <div className="project-context"><span>For</span><strong>{project.for}</strong></div>}
         <h2>{project.title}</h2>
         <p>{project.description}</p>
       </div>
