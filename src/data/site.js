@@ -1,4 +1,4 @@
-﻿export const site = {
+export const site = {
   name: "Thomas Tadege Eshibel",
   shortName: "Thomas Tadege",
   title: "Aspiring Full-Stack Developer & Space Science Student",
@@ -87,6 +87,19 @@ export const projects = [
       "Application structure, user workflows, educational technology, data consistency, interface design, and the difference between making an interface and building a dependable system."
   },
   {
+    title: "Hailu Academic Teaching Hub",
+    type: "Professional Teaching & Student Management Platform",
+    description:
+      "A dedicated academic teaching platform developed for an English teacher at Alemketema Secondary School, Merhabete. The platform provides a structured digital workspace for managing students, classes, assessments, marks, lessons, teaching resources, notes, and academic support.",
+    problem:
+      "Teachers often manage student information, marks, lessons, teaching materials, and personal teaching notes across different notebooks, files, and applications. This can make academic information harder to organize and maintain.",
+    approach:
+      "I developed a dedicated teaching hub that brings these activities into one connected platform. The system is designed around the teacher's actual workflow, allowing the teacher to manage students and classes, record and calculate academic results, organize lessons and resources, maintain notes, and use an integrated Teaching Assistant. The platform is independently configured and deployed for the teacher, with its own project, repository, deployment, and teacher-specific information.",
+    technologies: ["React", "TypeScript", "Vite", "HTML", "CSS", "Supabase", "Cloudflare", "AI-assisted development"],
+    publicUrl: "https://mr-haile-academic-teaching-hub.estifanos821.workers.dev/",
+    learned:
+      "Building a system for a real teacher helped me understand how software requirements change when moving from a personal project to a system intended for actual use. I strengthened my understanding of student data management, academic calculations, authentication, application state, database integration, deployment, system separation, and designing workflows around real users."
+  },  {
     title: "FUTURE_ACADEMY",
     type: "School Management & Digital Roster System",
     description:
