@@ -6577,3 +6577,36 @@ color: #172033;
     transition: none;
   }
 }
+
+/* Mobile header: keep theme switch and menu together on the right */
+@media (max-width: 768px) {
+  .nav-container {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+  }
+
+  .brand {
+    order: 1;
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+
+  .theme-toggle {
+    order: 2;
+    flex: 0 0 72px;
+    margin: 0 8px 0 10px;
+  }
+
+  .menu-button {
+    order: 3;
+    flex: 0 0 auto;
+    margin-left: 0;
+  }
+
+  .main-nav {
+    order: 4;
+    flex: 0 0 100%;
+    width: 100%;
+  }
+}
