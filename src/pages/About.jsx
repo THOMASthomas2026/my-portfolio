@@ -27,12 +27,15 @@ export default function About({ navigate }) {
             </p>
 
             <p>
-              My journey has been shaped by challenges, curiosity, and a strong
-              determination to learn and grow. These experiences have taught
-              me the importance of persistence, discipline, and seeing
-              difficulties as opportunities to improve. They continue to
-              motivate me to pursue my goals and develop skills that can make
-              a meaningful difference.
+              Coming from a rural community has been an important part of my
+              journey. My experiences have shaped my perspective, strengthened
+              my determination, and taught me to appreciate the value of
+              education and continuous learning. Although the path toward my
+              goals has not always been easy, I see challenges as opportunities
+              to develop resilience, discipline, and a stronger understanding
+              of myself and the world around me. I believe that a person's
+              background should not limit their ambitions or determine how far
+              they can go.
             </p>
 
             <p>
@@ -40,7 +43,9 @@ export default function About({ navigate }) {
               physics, modern physics, and the scientific questions behind
               space. These subjects have shaped the way I approach problems:
               first, understand the principles, then look for ways to apply
-              them.
+              them. I am especially interested in developing a deeper
+              understanding of scientific concepts and connecting theoretical
+              knowledge with practical applications.
             </p>
 
             <p>
@@ -48,16 +53,37 @@ export default function About({ navigate }) {
               interest in software development. I started with programming
               fundamentals and gradually moved into object-oriented
               programming, databases, web technologies, APIs, backend
-              development, deployment, and complete software systems.
+              development, deployment, and complete software systems. Through
+              this journey, I have learned the importance of patience,
+              independent learning, experimentation, and continuous improvement.
             </p>
 
             <p>
               I do not see programming as something separate from science. I
               see it as a tool for expressing ideas, analyzing problems,
               building models, automating tasks, and creating systems that
-              people can actually use. My goal is to combine scientific
-              knowledge and technological skills to solve real-world problems
-              and contribute to meaningful progress in Ethiopia.
+              people can actually use. I enjoy turning ideas into practical
+              projects and exploring how technology can address real-world
+              needs.
+            </p>
+
+            <p>
+              My long-term goal is to combine Space Science, modern physics,
+              and technological skills to solve meaningful problems and
+              contribute to scientific and technological progress in Ethiopia.
+              I also hope to encourage young people, especially those from
+              rural communities, to believe in their potential, pursue
+              knowledge, and explore opportunities beyond the limitations they
+              may encounter.
+            </p>
+
+            <p>
+              My journey is still developing, and I recognize that there is
+              much more to learn. I am committed to growing through education,
+              practical projects, and new experiences. For me, progress means
+              not only achieving personal goals, but also using what I learn
+              to create useful solutions and make a positive difference in my
+              community and beyond.
             </p>
           </div>
 
@@ -270,4 +296,5 @@ export default function About({ navigate }) {
     </>
   );
 }
+
 
