@@ -9,7 +9,9 @@ export const site = {
   githubUser: "THOMASthomas2026",
   telegram: "@saintgebrel",
   telegramUrl: "https://t.me/saintgebrel",
-  location: "Merhabete Wereda, North Shewa, Ethiopia",
+  whatsappUrl: "https://wa.me/qr/H2VHUGCBPFYTM1",
+  linkedinUrl: "https://www.linkedin.com/in/thomas-tadege-2415433b1",
+  location: "Addis Ababa, Ethiopia",
   tagline: "Building with code. Exploring with science. Solving real problems.",
   vision:
     "To become a strong Full-Stack Developer while continuing to grow in Space Science and scientific problem solving, combining software, engineering, mathematics, physics, and space-related applications."
@@ -234,4 +236,3 @@ export const projects = [
       "Problem identification, engineering thinking, teamwork, and connecting classroom learning with community problems."
   }
 ];
-

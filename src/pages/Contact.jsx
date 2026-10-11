@@ -12,7 +12,10 @@ import {
   FaLightbulb,
   FaArrowRight,
   FaExternalLinkAlt,
-  FaCheck
+  FaCheck,
+  FaWhatsapp,
+  FaLinkedin,
+  FaMapMarkerAlt
 } from "react-icons/fa";
 
 const reasons = [
@@ -54,7 +57,7 @@ export default function Contact() {
     const formData = new FormData(form);
 
     formData.append("access_key", "f266a8fb-eeb5-4790-8818-0e18cc0a0191");
-    formData.append("subject", "New Contact Message Ã¢â‚¬â€ Thomas Tadege Portfolio");
+    formData.append("subject", "New Contact Message ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Thomas Tadege Portfolio");
     formData.append("from_name", "Thomas Tadege Portfolio");
 
     try {
@@ -338,6 +341,47 @@ export default function Contact() {
                   <FaExternalLinkAlt />
                 </div>
 
+              </a>
+              {/* WHATSAPP */}
+              <a href={site.whatsappUrl} target="_blank" rel="noreferrer" className="contact-big-card">
+                <div className="contact-card-top">
+                  <div className="contact-card-icon whatsapp-icon"><FaWhatsapp /></div>
+                  <span className="contact-card-number">04</span>
+                </div>
+                <div className="contact-card-content">
+                  <span>WHATSAPP</span>
+                  <h3>Message me</h3>
+                  <p>Contact me directly for discussions, collaboration, and opportunities.</p>
+                </div>
+                <div className="contact-card-arrow"><FaExternalLinkAlt /></div>
+              </a>
+
+              {/* LINKEDIN */}
+              <a href={site.linkedinUrl} target="_blank" rel="noreferrer" className="contact-big-card">
+                <div className="contact-card-top">
+                  <div className="contact-card-icon linkedin-icon"><FaLinkedin /></div>
+                  <span className="contact-card-number">05</span>
+                </div>
+                <div className="contact-card-content">
+                  <span>LINKEDIN</span>
+                  <h3>Thomas Tadege</h3>
+                  <p>Connect with me professionally and follow my academic and technical journey.</p>
+                </div>
+                <div className="contact-card-arrow"><FaExternalLinkAlt /></div>
+              </a>
+
+              {/* LOCATION */}
+              <a href="https://www.google.com/maps/search/?api=1&query=Addis+Ababa%2C+Ethiopia" target="_blank" rel="noreferrer" className="contact-big-card">
+                <div className="contact-card-top">
+                  <div className="contact-card-icon location-icon"><FaMapMarkerAlt /></div>
+                  <span className="contact-card-number">06</span>
+                </div>
+                <div className="contact-card-content">
+                  <span>LOCATION</span>
+                  <h3>{site.location}</h3>
+                  <p>My public location in Ethiopia.</p>
+                </div>
+                <div className="contact-card-arrow"><FaExternalLinkAlt /></div>
               </a>
 
             </div>
