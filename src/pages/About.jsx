@@ -20,16 +20,26 @@ export default function About({ navigate }) {
             </h2>
 
             <p className="lead-text">
-              I am Thomas Tadege Eshibel, a university student from Ethiopia
-              currently studying Space Science at Shaggar Institute of
-              Technology.
+              I am Thomas Tadege Eshibel, a university student from Sergina
+              Kebele, Merhabete Woreda, North Shewa Zone, Amhara Region,
+              Ethiopia, currently studying Space Science at Shaggar Institute
+              of Technology.
+            </p>
+
+            <p>
+              My journey has been shaped by challenges, curiosity, and a strong
+              determination to learn and grow. These experiences have taught
+              me the importance of persistence, discipline, and seeing
+              difficulties as opportunities to improve. They continue to
+              motivate me to pursue my goals and develop skills that can make
+              a meaningful difference.
             </p>
 
             <p>
               My academic interests are strongly connected to mathematics,
               physics, modern physics, and the scientific questions behind
               space. These subjects have shaped the way I approach problems:
-              first understand the principles, then look for a way to apply
+              first, understand the principles, then look for ways to apply
               them.
             </p>
 
@@ -45,7 +55,9 @@ export default function About({ navigate }) {
               I do not see programming as something separate from science. I
               see it as a tool for expressing ideas, analyzing problems,
               building models, automating tasks, and creating systems that
-              people can actually use.
+              people can actually use. My goal is to combine scientific
+              knowledge and technological skills to solve real-world problems
+              and contribute to meaningful progress in Ethiopia.
             </p>
           </div>
 
@@ -258,3 +270,4 @@ export default function About({ navigate }) {
     </>
   );
 }
+
