@@ -1,4 +1,4 @@
-﻿import React from "react";
+import React from "react";
 import { site } from "../data/site";
 
 export default function Home({ navigate }) {
@@ -20,10 +20,14 @@ export default function Home({ navigate }) {
             </h2>
 
             <p className="hero-description">
-              I am a university student at Shaggar Institute of Technology,
-              studying Space Science and developing my skills in software
-              engineering, scientific problem solving, and practical system
-              development.
+              I am a Space Science student at Shaggar Institute of Technology, developing
+              my skills in modern physics, scientific problem-solving, and
+              software engineering.
+
+              My work connects scientific understanding with practical
+              technology. Through independent projects, I explore how
+              programming, databases, and software systems can turn ideas
+              into useful solutions to real-world problems.
             </p>
 
             <p className="hero-description">
@@ -163,10 +167,10 @@ export default function Home({ navigate }) {
             </h2>
 
             <p>
-              My academic path gives me a foundation in mathematics, physics,
-              chemistry, engineering, and scientific thinking. My independent
-              programming work gives me another way to turn ideas into working
-              systems.
+              My studies provide a foundation in mathematics, physics, chemistry,
+              engineering, and scientific thinking. Alongside my academic work,
+              I develop practical software projects that help me turn ideas
+              into working systems and learn through building and testing.
             </p>
 
           </div>
@@ -181,9 +185,10 @@ export default function Home({ navigate }) {
               <h3>Science</h3>
 
               <p>
-                I am especially interested in modern physics and Space Science,
-                and I want to understand the principles behind the systems I
-                eventually build.
+                I am particularly interested in modern physics and Space Science.
+                I want to understand the principles governing the universe
+                and explore how scientific knowledge can be applied through
+                research, computation, and engineering.
               </p>
 
             </article>

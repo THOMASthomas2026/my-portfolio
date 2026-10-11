@@ -6,19 +6,19 @@ const directions = [
     number: "01",
     label: "BUILD",
     title: "Software",
-    text: "Strong full-stack engineering and system-building ability."
+    text: "Build reliable, secure, and accessible digital systems that address practical needs in rural education, information access, and community services."
   },
   {
     number: "02",
     label: "UNDERSTAND",
     title: "Science",
-    text: "Deeper mathematics, physics, modern physics, and Space Science."
+    text: "Strengthen my knowledge of mathematics, physics, modern physics, and Space Science so I can investigate scientific and engineering challenges affecting communities."
   },
   {
     number: "03",
     label: "CONNECT",
     title: "Computation",
-    text: "Use programming as a tool for scientific and engineering problems."
+    text: "Apply programming, data analysis, and mathematical modeling to explore scientific problems and potential solutions for rural development."
   }
 ];
 
@@ -26,32 +26,32 @@ const developmentAreas = [
   {
     number: "01",
     title: "Advanced software engineering",
-    text: "Improve architecture, testing, security, performance, deployment, maintainability, and reliability."
+    text: "Improve architecture, testing, security, performance, and reliability so that the systems I build are practical, maintainable, and suitable for their users."
   },
   {
     number: "02",
     title: "Scientific computing",
-    text: "Develop stronger computational tools for mathematics, physics, simulation, and scientific data analysis."
+    text: "Develop computational skills for mathematics, physics, simulation, and data analysis, with future applications in environmental monitoring, agriculture, and resource management where appropriate."
   },
   {
     number: "03",
     title: "Space Science",
-    text: "Continue building deeper scientific understanding as my university studies progress."
+    text: "Build deeper scientific understanding and explore how Space Science and Earth-observation technologies may help monitor environmental conditions and natural resources."
   },
   {
     number: "04",
     title: "Modern physics",
-    text: "Explore the physical ideas that help explain the universe and strengthen my scientific foundation."
+    text: "Explore the physical principles that explain the universe while strengthening the scientific reasoning and mathematical foundation needed for future research."
   },
   {
     number: "05",
     title: "Communication",
-    text: "Become more confident explaining technical and scientific ideas clearly to different audiences."
+    text: "Improve my ability to explain technical ideas, listen to community needs, collaborate with others, and communicate solutions clearly to people with different backgrounds."
   },
   {
     number: "06",
     title: "Problem solving",
-    text: "Keep practicing how to turn unclear real-world problems into structured, testable solutions."
+    text: "Learn to investigate real challenges, especially those affecting rural communities, and develop solutions that are affordable, testable, accessible, and realistic to maintain."
   }
 ];
 
@@ -61,7 +61,7 @@ export default function Vision() {
       <PageTitle
         eyebrow="VISION"
         title="Where I want this journey to lead."
-        description="I want to grow at the intersection of software, science, mathematics, physics, engineering, and Space Science."
+        description="My vision is to connect software, science, and engineering with practical solutions for rural Ethiopia."
       />
 
       {/* =====================================================
@@ -93,11 +93,7 @@ export default function Vision() {
                 <span className="vision-block-number">01</span>
 
                 <p>
-                  My goal is to become a strong Full-Stack Developer while
-                  continuing my education and development in Space Science.
-                  I do not want these paths to remain separate. I want software
-                  to become one of the tools through which I understand and
-                  work on scientific and engineering problems.
+                  My goal is to become a strong Full-Stack Developer while continuing my education in Space Science. I want to connect these paths by using technology to investigate and address real problems, especially those affecting rural Ethiopian communities. I am passionate about helping people who have limited access to educational resources, reliable information, and useful digital services. I want to develop affordable, practical systems that respond to local needs rather than build technology for its own sake.
                 </p>
               </div>
 
@@ -106,10 +102,7 @@ export default function Vision() {
                 <span className="vision-block-number">02</span>
 
                 <p>
-                  As my academic foundation becomes stronger, I want to study
-                  more advanced physics and mathematics when they become
-                  relevant to Space Science. I am especially interested in
-                  modern physics and the computational side of scientific work.
+                  As my academic foundation becomes stronger, I want to study advanced mathematics, physics, modern physics, and Space Science. I am also interested in how scientific and engineering knowledge can help us understand challenges involving agriculture, water resources, energy, environmental conditions, and rural infrastructure. I want to learn how to apply scientific reasoning to these problems while respecting local knowledge and the realities of the communities affected.
                 </p>
               </div>
 
@@ -118,10 +111,7 @@ export default function Vision() {
                 <span className="vision-block-number">03</span>
 
                 <p>
-                  In the future, this could lead toward scientific computing,
-                  data analysis, simulation, software for scientific systems,
-                  space-related applications, and other areas where computation
-                  helps answer difficult scientific questions.
+                  In the future, I hope to explore scientific computing, data analysis, mathematical modeling, simulation, and space-related applications. These skills may help me investigate environmental conditions, interpret agricultural and resource-related information, and support better-informed decisions. I want to explore how technologies such as data analysis and Earth observation could contribute to rural development, while recognizing that useful solutions depend on reliable data, appropriate tools, and local understanding.
                 </p>
               </div>
 
@@ -130,11 +120,7 @@ export default function Vision() {
                 <span className="vision-block-number">04</span>
 
                 <p>
-                  I also want to keep developing the ability to identify
-                  problems around me and approach them systematically. My
-                  projects are not only demonstrations of technology; they are
-                  part of learning how to understand a problem, design a
-                  solution, test it, and improve it.
+                  I am strongly motivated to solve problems that affect rural communities, including my own community in Merhabete and similar places across Ethiopia. I want to listen to the people experiencing these challenges, understand their needs, and work with others to develop appropriate solutions. My projects are opportunities to learn how to identify a problem, design a solution, test it, and improve it. I believe technology should be affordable, accessible, reliable, and realistic to maintain in the places where it is needed.
                 </p>
               </div>
 
@@ -202,8 +188,7 @@ export default function Vision() {
             </h2>
 
             <p>
-              My next stage is about going deeper rather than simply collecting
-              more technologies.
+              My next stage is about developing deeper skills that can help me build reliable technology, understand scientific problems, and contribute to practical solutions for rural Ethiopia.
             </p>
 
           </div>
@@ -278,10 +263,7 @@ export default function Vision() {
                 </span>
 
                 <p>
-                  I am still at an early stage of my academic and professional
-                  journey. I do not expect to know everything now. My goal is
-                  to build a strong foundation, keep learning, and gradually
-                  take on more difficult scientific and engineering problems.
+                  I am still at an early stage of my academic and professional journey, and I know that meaningful change takes time. I want to build a strong foundation through university study, independent projects, practical experiments, and collaboration. I hope to gradually develop the skills needed to investigate rural challenges such as limited educational resources, difficulties accessing useful information, and gaps in essential services. Rather than claiming to have all the answers, I want to learn how to create and evaluate solutions responsibly.
                 </p>
 
               </div>
@@ -294,9 +276,7 @@ export default function Vision() {
                 </span>
 
                 <p>
-                  I want my future work to reflect both sides of my development:
-                  the ability to build reliable software and the ability to
-                  understand scientific problems deeply.
+                  I want my future work to reflect both sides of my development: the ability to build reliable software and the ability to understand scientific problems deeply. My long-term ambition is to contribute to an Ethiopia where rural communities have better opportunities to access education, information, and appropriate technology. I want to help narrow the gap between technological progress and the needs of people living far from major urban centers. I also hope to encourage young people from rural backgrounds to believe that they can contribute to science, engineering, and innovation.
                 </p>
 
               </div>
