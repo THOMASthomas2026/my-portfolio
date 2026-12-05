@@ -30,35 +30,9 @@ return (
 <div className="container nav-container">
 <button className="brand" onClick={() => go("/")} aria-label="Go to home">
 <span className="brand-text">
-<strong>TT</strong>
+<img src="/images/thomas-profile.jpg" alt="" />
 </span>
 </button>
-
-      <div className="nav-actions">
-      <button
-        className="theme-toggle"
-        type="button"
-        role="switch"
-        aria-checked={theme === "light"}
-        aria-label={`Switch to ${theme === "dark" ? "light" : "dark"} theme`}
-        title={`Switch to ${theme === "dark" ? "light" : "dark"} theme`}
-        onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
-      >
-        <span className="theme-icon moon" aria-hidden="true">☾</span>
-        <span className="theme-icon sun" aria-hidden="true">☀</span>
-        <span className="theme-toggle-knob" aria-hidden="true"></span>
-      </button>
-
-      <button
-        className="menu-button"
-        onClick={() => setMenuOpen(!menuOpen)}
-        aria-label="Toggle navigation"
-        aria-expanded={menuOpen}
-        aria-controls="primary-navigation"
-      >
-        <span></span><span></span>
-      </button>
-      </div>
 
       <nav id="primary-navigation" className={menuOpen ? "main-nav open" : "main-nav"} aria-label="Primary navigation">
         {navItems.map((item) => (
@@ -75,6 +49,32 @@ return (
           </a>
         ))}
       </nav>
+
+      <div className="nav-actions">
+        <button
+          className="theme-toggle"
+          type="button"
+          role="switch"
+          aria-checked={theme === "light"}
+          aria-label={`Switch to ${theme === "dark" ? "light" : "dark"} theme`}
+          title={`Switch to ${theme === "dark" ? "light" : "dark"} theme`}
+          onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
+        >
+          <span className="theme-icon moon" aria-hidden="true">☾</span>
+          <span className="theme-icon sun" aria-hidden="true">☀</span>
+          <span className="theme-toggle-knob" aria-hidden="true"></span>
+        </button>
+
+        <button
+          className="menu-button"
+          onClick={() => setMenuOpen(!menuOpen)}
+          aria-label="Toggle navigation"
+          aria-expanded={menuOpen}
+          aria-controls="primary-navigation"
+        >
+          <span></span><span></span>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -84,7 +84,7 @@ return (
     <div className="container footer-grid">
       <div className="footer-identity">
         <h3>{site.name}</h3>
-        <p className="footer-role">Space Science Student · Software Developer</p>
+        <p className="footer-role">Space Science Student · Full-Stack Developer</p>
         <p>Exploring science. Building technology. Creating impact.</p>
       </div>
 

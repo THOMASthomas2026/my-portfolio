@@ -12,22 +12,30 @@ const skillGroups = [
       ["CSS", "Responsive layouts and interface design"],
       ["React", "Component-based frontend development"],
       ["Node.js", "Server-side JavaScript"],
-      ["Express.js", "Backend routes and APIs"]
+      ["Express.js", "Backend routes and APIs"],
+      ["Object-Oriented Programming", "Classes and application structure"]
     ]
   },
   {
     number: "02",
-    title: "Backend & Databases",
+    title: "Backend Development",
     items: [
       ["REST APIs", "HTTP request and response design"],
-      ["PostgreSQL", "Relational database for deployed applications"],
-      ["SQL", "Queries and structured data"],
       ["FastAPI", "Python backend services"],
       ["SQLAlchemy", "Database models and operations"]
     ]
   },
   {
     number: "03",
+    title: "Databases",
+    items: [
+      ["PostgreSQL", "Relational database for deployed applications"],
+      ["SQL", "Queries and structured data"],
+      ["SQLite", "Local and desktop application data"]
+    ]
+  },
+  {
+    number: "04",
     title: "Development Tools",
     items: [
       ["Git", "Version control and project history"],
@@ -37,17 +45,15 @@ const skillGroups = [
     ]
   },
   {
-    number: "04",
-    title: "Design & Creative Tools",
+    number: "05",
+    title: "Design Tools",
     items: [
       ["Figma", "Interface exploration and prototyping"],
-      ["UI/UX design", "Layout, hierarchy and usability"],
-      ["Graphic design", "Visual communication"],
-      ["Video editing", "Creative media editing"]
+      ["UI/UX design", "Layout, hierarchy and usability"]
     ]
   },
   {
-    number: "05",
+    number: "06",
     title: "Academic & Scientific Tools",
     items: [
       ["LaTeX", "Technical and academic documents"],
@@ -58,7 +64,7 @@ const skillGroups = [
     ]
   },
   {
-    number: "06",
+    number: "07",
     title: "Cybersecurity — Learning",
     items: [
       ["Cybersecurity fundamentals", "Core concepts and security thinking"],

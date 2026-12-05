@@ -11,9 +11,8 @@ export default function Home({ navigate }) {
           <div className="editorial-copy">
             <p className="editorial-role"><span></span> Full-Stack Developer</p>
             <h1 id="hero-title">
-              Thomas<br />Tadege
+              THOMAS T.
             </h1>
-            <p className="editorial-script">Eshibel</p>
           </div>
 
           <div className="editorial-profile">
@@ -26,8 +25,8 @@ export default function Home({ navigate }) {
 
           <div className="editorial-bottom">
             <p>
-              <strong>Space Science Student</strong>
-              <span>Second-year BSc · Shaggar Institute of Technology</span>
+              <strong>Thomas T. Eshibel</strong>
+              <span>Full-Stack Developer · Space Science Student</span>
             </p>
             <p>
               Building practical digital experiences through software,
