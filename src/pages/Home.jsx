@@ -8,16 +8,33 @@ export default function Home({ navigate }) {
         <div className="editorial-grid" aria-hidden="true"></div>
 
         <div className="container editorial-hero-grid">
-          <div className="editorial-portrait-card" aria-label="Thomas T. Eshibel portrait">
+          <div className="editorial-portrait-card" aria-label="Thomas T. Eshibel portrait with science, technology, and problem-solving interests">
+            <div className="editorial-orbit-rings" aria-hidden="true">
+              <span className="orbit-ring orbit-ring-outer"></span>
+              <span className="orbit-ring orbit-ring-middle"></span>
+              <span className="orbit-crosshair orbit-crosshair-horizontal"></span>
+              <span className="orbit-crosshair orbit-crosshair-vertical"></span>
+            </div>
+            <div className="editorial-orbit-label orbit-label-science">
+              <span>01</span><strong>SCIENCE</strong>
+            </div>
+            <div className="editorial-orbit-label orbit-label-technology">
+              <span>02</span><strong>TECHNOLOGY</strong>
+            </div>
+            <div className="editorial-orbit-label orbit-label-problem">
+              <span>03</span><strong>PROBLEM SOLVING</strong>
+            </div>
+            <div className="editorial-orbit-label orbit-label-security">
+              <span>04</span><strong>SECURITY</strong>
+            </div>
             <div className="editorial-portrait-ring">
               <img src="/images/thomas-profile.jpg" alt="Thomas T. Eshibel" />
             </div>
-            <span>Thomas T. Eshibel</span>
           </div>
           <div className="editorial-copy">
             <p className="editorial-role"><span></span> Full-Stack Developer</p>
             <h1 id="hero-title">
-              THOMAS T. ESHIBEL
+              THOMAS T.<br />ESHIBEL
             </h1>
           </div>
 
@@ -53,6 +70,24 @@ export default function Home({ navigate }) {
             <a href={site.github} target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
             <a href={site.linkedinUrl} target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a>
           </div>
+        </div>
+      </section>
+
+      <section className="home-details-strip" aria-label="Academic achievement and phone contact">
+        <div className="container home-details-grid">
+          <article className="home-detail-card home-gpa-card">
+            <span className="home-detail-label">ACADEMIC SNAPSHOT</span>
+            <div className="home-gpa-value">
+              <strong>3.93</strong>
+              <span>/ 4.00</span>
+            </div>
+            <p>First-year cumulative GPA · Space Science</p>
+          </article>
+          <a className="home-detail-card home-phone-card" href="tel:+251934216337">
+            <span className="home-detail-label">PHONE / DIRECT CONTACT</span>
+            <strong>+251-934-216-337</strong>
+            <span className="home-phone-action">Call Thomas <span aria-hidden="true">↗</span></span>
+          </a>
         </div>
       </section>
 

@@ -45,7 +45,7 @@ export default function Journey() {
       </section>
 
       <section className="page-section soft">
-        <div className="container narrow">
+        <div className="container narrow journey-summary-card">
           <span className="eyebrow">WHAT I LEARNED FROM THE JOURNEY</span>
           <h2>Technology is a problem-solving process.</h2>
           <p>

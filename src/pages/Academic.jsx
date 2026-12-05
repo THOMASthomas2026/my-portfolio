@@ -199,21 +199,25 @@ export default function Academic() {
 
           <div className="academic-principle-points">
             <div>
+              <span>01</span>
               <strong>Understand</strong>
               <span>Learn the underlying idea.</span>
             </div>
 
             <div>
+              <span>02</span>
               <strong>Connect</strong>
               <span>Relate it to other disciplines.</span>
             </div>
 
             <div>
+              <span>03</span>
               <strong>Apply</strong>
               <span>Use it on a real problem.</span>
             </div>
 
             <div>
+              <span>04</span>
               <strong>Improve</strong>
               <span>Learn from the result.</span>
             </div>
