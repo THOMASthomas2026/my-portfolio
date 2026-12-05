@@ -351,7 +351,6 @@ export default function Contact() {
                 <div className="contact-card-content">
                   <span>WHATSAPP</span>
                   <h3>Message me</h3>
-                  <p>Contact me directly for discussions, collaboration, and opportunities.</p>
                 </div>
                 <div className="contact-card-arrow"><FaExternalLinkAlt /></div>
               </a>

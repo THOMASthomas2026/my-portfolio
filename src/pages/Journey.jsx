@@ -3,16 +3,17 @@
 const stages = [
   ["01", "Programming fundamentals", "I started by learning how programs work: variables, input, conditions, loops, functions, errors, and basic problem decomposition."],
   ["02", "Python", "Python became my foundation for turning logic into working programs. I built small projects such as a Quiz App, Expense Tracker, and Calculator."],
-  ["03", "Object-Oriented Programming", "OOP helped me think about programs as organized systems with reusable structures rather than only collections of instructions."],
-  ["04", "SQL & Databases", "I learned how applications store, retrieve, organize, and connect information. This became important when my projects started managing real records."],
-  ["05", "HTTP & APIs", "I learned how applications communicate. Understanding requests, responses, endpoints, and APIs helped me move from isolated interfaces toward connected applications."],
-  ["06", "Git & GitHub", "Version control taught me to preserve project history, manage changes, back up important work, and work more systematically."],
-  ["07", "HTML, CSS & JavaScript", "I developed frontend skills for structure, styling, interaction, responsive design, and user-facing interfaces."],
-  ["08", "Backend development", "I moved into FastAPI, REST APIs, SQLAlchemy, authentication, database relationships, and server-side application logic."],
-  ["09", "Complete web systems", "Projects such as the teaching hub and professional websites taught me to think about users, workflows, public interfaces, administration, and data consistency."],
-  ["10", "FUTURE_ACADEMY", "Building a school management system pushed me toward full-stack system thinking: requirements, architecture, roles, APIs, databases, testing, deployment, reliability, and recovery."],
-  ["11", "AI-assisted development", "I use AI tools as development accelerators, but I direct the requirements, architecture, testing, debugging, review, and final decisions. The goal is understanding the system, not simply generating code."],
-  ["12", "Next stage", "My next direction is to strengthen software engineering while continuing deeper Space Science and modern physics, especially where computation can support scientific work."]
+  ["03", "Java", "Java introduced me to structured object-oriented development through academic desktop applications and team projects, including JavaFX, Maven, and SQLite."],
+  ["04", "Object-Oriented Programming", "OOP helped me think about programs as organized systems with reusable structures rather than only collections of instructions."],
+  ["05", "SQL & Databases", "I learned how applications store, retrieve, organize, and connect information. This became important when my projects started managing real records."],
+  ["06", "HTTP & APIs", "I learned how applications communicate. Understanding requests, responses, endpoints, and APIs helped me move from isolated interfaces toward connected applications."],
+  ["07", "Git & GitHub", "Version control taught me to preserve project history, manage changes, back up important work, and work more systematically."],
+  ["08", "HTML, CSS & JavaScript", "I developed frontend skills for structure, styling, interaction, responsive design, and user-facing interfaces."],
+  ["09", "Backend development", "I moved into FastAPI, REST APIs, SQLAlchemy, authentication, database relationships, and server-side application logic."],
+  ["10", "Complete web systems", "Projects such as the teaching hub and professional websites taught me to think about users, workflows, public interfaces, administration, and data consistency."],
+  ["11", "FUTURE_ACADEMY", "Building a school management system pushed me toward full-stack system thinking: requirements, architecture, roles, APIs, databases, testing, deployment, reliability, and recovery."],
+  ["12", "AI-assisted development", "I use AI tools as development accelerators, but I direct the requirements, architecture, testing, debugging, review, and final decisions. The goal is understanding the system, not simply generating code."],
+  ["13", "Next stage", "My next direction is to strengthen cybersecurity and continue deeper Space Science, especially where security, scientific reasoning, and technology support one another."]
 ];
 
 export default function Journey() {

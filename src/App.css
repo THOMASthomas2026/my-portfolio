@@ -400,6 +400,49 @@ main { overflow: hidden; }
   background-size: 3px 3px, 5px 5px;
   mix-blend-mode: overlay;
 }
+.editorial-profile { display: none; }
+.editorial-portrait-card {
+  position: absolute;
+  z-index: 4;
+  right: 7%;
+  top: 50%;
+  width: 240px;
+  height: 240px;
+  transform: translateY(-50%);
+  display: grid;
+  place-items: center;
+}
+.editorial-portrait-ring {
+  width: 216px;
+  height: 216px;
+  overflow: hidden;
+  border: 7px solid var(--panel);
+  border-radius: 50%;
+  outline: 2px solid var(--line-strong);
+  box-shadow: 0 28px 70px rgba(0,0,0,.38);
+}
+.editorial-portrait-ring img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 18%;
+  filter: grayscale(100%) contrast(1.12) brightness(var(--portrait-brightness));
+}
+.editorial-portrait-card > span {
+  position: absolute;
+  right: -18px;
+  bottom: -22px;
+  min-width: 170px;
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  background: var(--cinema);
+  color: var(--text);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-align: center;
+  text-transform: uppercase;
+}
 .editorial-profile-glow {
   position: absolute;
   z-index: 2;
@@ -1085,6 +1128,20 @@ main { overflow: hidden; }
   .editorial-hero { min-height: 680px; margin-top: 68px; }
   .editorial-hero-grid { min-height: 680px; grid-template-columns: 1fr; grid-template-rows: 1fr 150px; }
   .editorial-profile { right: 0; bottom: 150px; width: 70%; height: calc(100% - 150px); }
+  .editorial-portrait-card {
+    right: 24px;
+    top: 38%;
+    width: 150px;
+    height: 150px;
+  }
+  .editorial-portrait-ring {
+    width: 138px;
+    height: 138px;
+    border-width: 5px;
+  }
+  .editorial-portrait-card > span {
+    display: none;
+  }
   .editorial-copy { grid-column: 1; }
   .editorial-copy h1 { font-size: clamp(64px, 17vw, 110px); line-height: .78; }
   .editorial-role { top: -76px; }

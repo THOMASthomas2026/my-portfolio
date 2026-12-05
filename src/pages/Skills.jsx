@@ -3,30 +3,37 @@ import React from "react";
 const skillGroups = [
   {
     number: "01",
-    title: "Programming & Development",
+    title: "Programming Languages",
     items: [
       ["Python", "Programming and command-line projects"],
       ["Java", "Academic Java and JavaFX development"],
       ["JavaScript", "Frontend interaction and application logic"],
-      ["HTML", "Semantic page structure"],
-      ["CSS", "Responsive layouts and interface design"],
-      ["React", "Component-based frontend development"],
-      ["Node.js", "Server-side JavaScript"],
-      ["Express.js", "Backend routes and APIs"],
       ["Object-Oriented Programming", "Classes and application structure"]
     ]
   },
   {
     number: "02",
+    title: "Frontend Development",
+    items: [
+      ["HTML", "Semantic page structure"],
+      ["CSS", "Responsive layouts and interface design"],
+      ["JavaScript", "Interactive browser experiences"],
+      ["React", "Component-based frontend development"]
+    ]
+  },
+  {
+    number: "03",
     title: "Backend Development",
     items: [
+      ["Node.js", "Server-side JavaScript"],
+      ["Express.js", "Backend routes and APIs"],
       ["REST APIs", "HTTP request and response design"],
       ["FastAPI", "Python backend services"],
       ["SQLAlchemy", "Database models and operations"]
     ]
   },
   {
-    number: "03",
+    number: "04",
     title: "Databases",
     items: [
       ["PostgreSQL", "Relational database for deployed applications"],
@@ -35,7 +42,7 @@ const skillGroups = [
     ]
   },
   {
-    number: "04",
+    number: "05",
     title: "Development Tools",
     items: [
       ["Git", "Version control and project history"],
@@ -45,7 +52,7 @@ const skillGroups = [
     ]
   },
   {
-    number: "05",
+    number: "06",
     title: "Design Tools",
     items: [
       ["Figma", "Interface exploration and prototyping"],
@@ -53,7 +60,7 @@ const skillGroups = [
     ]
   },
   {
-    number: "06",
+    number: "07",
     title: "Academic & Scientific Tools",
     items: [
       ["LaTeX", "Technical and academic documents"],
@@ -64,7 +71,7 @@ const skillGroups = [
     ]
   },
   {
-    number: "07",
+    number: "08",
     title: "Cybersecurity — Learning",
     items: [
       ["Cybersecurity fundamentals", "Core concepts and security thinking"],

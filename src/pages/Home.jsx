@@ -8,6 +8,12 @@ export default function Home({ navigate }) {
         <div className="editorial-grid" aria-hidden="true"></div>
 
         <div className="container editorial-hero-grid">
+          <div className="editorial-portrait-card" aria-label="Thomas T. Eshibel portrait">
+            <div className="editorial-portrait-ring">
+              <img src="/images/thomas-profile.jpg" alt="Thomas T. Eshibel" />
+            </div>
+            <span>Thomas T. Eshibel</span>
+          </div>
           <div className="editorial-copy">
             <p className="editorial-role"><span></span> Full-Stack Developer</p>
             <h1 id="hero-title">
