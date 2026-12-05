@@ -1772,5 +1772,11 @@ main { overflow: hidden; }
 }
 
 
-/* Slightly raise SECURITY orbit label */
-.orbit-label-security { bottom: 12px; }
+
+
+/* Position SECURITY closer to portrait */
+.editorial-portrait-card .orbit-label-security {
+  bottom: 55px;
+  left: 50%;
+  transform: translateX(-50%);
+}
