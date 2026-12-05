@@ -1,24 +1,34 @@
 import React from "react";
 import PageTitle from "../components/PageTitle";
 
-const directions = [
+const careerDirections = [
   {
     number: "01",
-    label: "BUILD",
-    title: "Software",
-    text: "Build reliable, secure, and accessible digital systems that address practical needs in rural education, information access, and community services."
+    label: "SECURE",
+    title: "External Security Testing",
+    text: "My goal is to become a skilled Cybersecurity Engineer specializing in ethical hacking and black-box penetration testing. I want to understand how systems, applications, and networks can be attacked so vulnerabilities are identified before malicious actors exploit them.",
+    accent: "01"
   },
   {
     number: "02",
     label: "UNDERSTAND",
-    title: "Science",
-    text: "Strengthen my knowledge of mathematics, physics, modern physics, and Space Science so I can investigate scientific and engineering challenges affecting communities."
+    title: "Scientific Foundations",
+    text: "While continuing my education in Space Science, I want to strengthen my foundations in mathematics, physics, computer science, networking, operating systems, and programming. Scientific reasoning will help me understand complex security challenges.",
+    accent: "02"
   },
   {
     number: "03",
-    label: "CONNECT",
-    title: "Computation",
-    text: "Apply programming, data analysis, and mathematical modeling to explore scientific problems and potential solutions for rural development."
+    label: "INVESTIGATE",
+    title: "Research & Assessment",
+    text: "I want to specialize in penetration testing, vulnerability assessment, web application security, network security, and security research. My goal is to test authorized systems, evaluate impact, communicate findings, and support responsible fixes.",
+    accent: "03"
+  },
+  {
+    number: "04",
+    label: "PROTECT",
+    title: "Safer Digital Communities",
+    text: "I am motivated to make digital technology safer and more accessible for rural Ethiopian communities, including Merhabete. Security should be practical, affordable, ethical, and understandable as essential services become increasingly digital.",
+    accent: "04"
   }
 ];
 
@@ -60,8 +70,8 @@ export default function Vision() {
     <>
       <PageTitle
         eyebrow="VISION"
-        title="Where I want this journey to lead."
-        description="My vision is to connect software, science, and engineering with practical solutions for rural Ethiopia."
+        title="Cybersecurity Engineer | Aspiring Black-Box Penetration Tester"
+        description="Combining scientific thinking, ethical hacking, and security research to build a safer digital future."
       />
 
       {/* =====================================================
@@ -72,97 +82,40 @@ export default function Vision() {
 
         <div className="container">
 
-          <div className="vision-direction-layout">
-
-            <div className="vision-direction-intro">
-
-              <span className="section-label">
-                LONG-TERM DIRECTION
-              </span>
-
-              <h2>
-                Become a strong software developer without leaving science behind.
-              </h2>
-
+          <div className="career-vision-heading">
+            <div>
+              <span className="section-label">LONG-TERM DIRECTION</span>
+              <h2>Become a Cybersecurity Engineer without Leaving Science Behind.</h2>
             </div>
-
-
-            <div className="vision-direction-content">
-
-              <div className="vision-text-block">
-                <span className="vision-block-number">01</span>
-
-                <p>
-                  My goal is to become a strong Full-Stack Developer while continuing my education in Space Science. I want to connect these paths by using technology to investigate and address real problems, especially those affecting rural Ethiopian communities. I am passionate about helping people who have limited access to educational resources, reliable information, and useful digital services. I want to develop affordable, practical systems that respond to local needs rather than build technology for its own sake.
-                </p>
-              </div>
-
-
-              <div className="vision-text-block">
-                <span className="vision-block-number">02</span>
-
-                <p>
-                  As my academic foundation becomes stronger, I want to study advanced mathematics, physics, modern physics, and Space Science. I am also interested in how scientific and engineering knowledge can help us understand challenges involving agriculture, water resources, energy, environmental conditions, and rural infrastructure. I want to learn how to apply scientific reasoning to these problems while respecting local knowledge and the realities of the communities affected.
-                </p>
-              </div>
-
-
-              <div className="vision-text-block">
-                <span className="vision-block-number">03</span>
-
-                <p>
-                  In the future, I hope to explore scientific computing, data analysis, mathematical modeling, simulation, and space-related applications. These skills may help me investigate environmental conditions, interpret agricultural and resource-related information, and support better-informed decisions. I want to explore how technologies such as data analysis and Earth observation could contribute to rural development, while recognizing that useful solutions depend on reliable data, appropriate tools, and local understanding.
-                </p>
-              </div>
-
-
-              <div className="vision-text-block">
-                <span className="vision-block-number">04</span>
-
-                <p>
-                  I am strongly motivated to solve problems that affect rural communities, including my own community in Merhabete and similar places across Ethiopia. I want to listen to the people experiencing these challenges, understand their needs, and work with others to develop appropriate solutions. My projects are opportunities to learn how to identify a problem, design a solution, test it, and improve it. I believe technology should be affordable, accessible, reliable, and realistic to maintain in the places where it is needed.
-                </p>
-              </div>
-
-            </div>
-
+            <p>Cybersecurity Engineer | Aspiring Black-Box Penetration Tester</p>
           </div>
 
-
-          {/* THREE DIRECTIONS */}
-
-          <div className="vision-direction-cards">
-
-            {directions.map((direction) => (
-              <article
-                className="vision-direction-card-new"
-                key={direction.number}
-              >
-
-                <div className="vision-direction-card-top">
-
-                  <span className="vision-direction-number">
-                    {direction.number}
-                  </span>
-
-                  <span className="vision-direction-label">
-                    {direction.label}
-                  </span>
-
+          <div className="cyber-career-grid">
+            {careerDirections.map((direction) => (
+              <article className="cyber-career-card" key={direction.number}>
+                <div className="cyber-card-top">
+                  <span className="cyber-card-number">{direction.number}</span>
+                  <span className="cyber-card-label">{direction.label}</span>
+                  <span className={`cyber-card-mark mark-${direction.number}`} aria-hidden="true"></span>
                 </div>
-
-                <h3>
-                  {direction.title}
-                </h3>
-
-                <p>
-                  {direction.text}
-                </p>
-
+                <h3>{direction.title}</h3>
+                <p>{direction.text}</p>
               </article>
             ))}
-
           </div>
+
+          <article className="cyber-philosophy-card">
+            <div>
+              <span>01 BUILD</span>
+              <h3>MY PHILOSOPHY</h3>
+            </div>
+            <p>
+              I believe strong cybersecurity begins with curiosity, scientific
+              thinking, continuous learning, and responsible experimentation.
+              Every system has weaknesses worth understanding, and every
+              security assessment should contribute to making that system stronger.
+            </p>
+          </article>
 
         </div>
 

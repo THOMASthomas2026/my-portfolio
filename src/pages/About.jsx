@@ -19,72 +19,63 @@ export default function About({ navigate }) {
               A Space Science student who builds with technology.
             </h2>
 
-            <p className="lead-text">
-              I am Thomas Tadege Eshibel, a university student from Sergina
-              Kebele, Merhabete Woreda, North Shewa Zone, Amhara Region,
-              Ethiopia, currently studying Space Science at Shaggar Institute
-              of Technology.
-            </p>
+            <div className="about-story-grid">
+              <article className="about-story-block about-story-lead">
+                <span>01 / Identity</span>
+                <p>
+                  I am Thomas Tadege Eshibel, a university student from Sergina
+                  Kebele, Merhabete Woreda, North Shewa Zone, Amhara Region,
+                  Ethiopia, currently studying Space Science at Shaggar
+                  Institute of Technology.
+                </p>
+              </article>
 
-            <p>
-              Coming from a rural community has been an important part of my
-              journey. My experiences have shaped my perspective, strengthened
-              my determination, and taught me to appreciate the value of
-              education and continuous learning. Although the path toward my
-              goals has not always been easy, I see challenges as opportunities
-              to develop resilience, discipline, and a stronger understanding
-              of myself and the world around me. I believe that a person's
-              background should not limit their ambitions or determine how far
-              they can go.
-            </p>
+              <article className="about-story-block">
+                <span>02 / Foundation</span>
+                <p>
+                  Coming from a rural community has shaped my perspective,
+                  strengthened my determination, and taught me the value of
+                  education and continuous learning. Challenges are opportunities
+                  to build resilience and deeper understanding.
+                </p>
+              </article>
 
-            <p>
-              My academic interests are strongly connected to mathematics,
-              physics, modern physics, and the scientific questions behind
-              space. These subjects have shaped the way I approach problems:
-              first, understand the principles, then look for ways to apply
-              them. I am especially interested in developing a deeper
-              understanding of scientific concepts and connecting theoretical
-              knowledge with practical applications.
-            </p>
+              <article className="about-story-block">
+                <span>03 / Science</span>
+                <p>
+                  Mathematics, physics, modern physics, and the scientific
+                  questions behind space shape how I approach problems: understand
+                  the principles, then find ways to apply them.
+                </p>
+              </article>
 
-            <p>
-              Alongside my university studies, I have developed a strong
-              interest in software development. I started with programming
-              fundamentals and gradually moved into object-oriented
-              programming, databases, web technologies, APIs, backend
-              development, deployment, and complete software systems. Through
-              this journey, I have learned the importance of patience,
-              independent learning, experimentation, and continuous improvement.
-            </p>
+              <article className="about-story-block">
+                <span>04 / Development</span>
+                <p>
+                  Alongside university, I am growing through programming,
+                  object-oriented development, databases, web technologies,
+                  APIs, backend systems, deployment, and complete software projects.
+                </p>
+              </article>
 
-            <p>
-              I do not see programming as something separate from science. I
-              see it as a tool for expressing ideas, analyzing problems,
-              building models, automating tasks, and creating systems that
-              people can actually use. I enjoy turning ideas into practical
-              projects and exploring how technology can address real-world
-              needs.
-            </p>
+              <article className="about-story-block">
+                <span>05 / Direction</span>
+                <p>
+                  I do not see programming as separate from science. It is a tool
+                  for expressing ideas, analyzing problems, building models,
+                  automating tasks, and creating useful systems.
+                </p>
+              </article>
 
-            <p>
-              My long-term goal is to combine Space Science, modern physics,
-              and technological skills to solve meaningful problems and
-              contribute to scientific and technological progress in Ethiopia.
-              I also hope to encourage young people, especially those from
-              rural communities, to believe in their potential, pursue
-              knowledge, and explore opportunities beyond the limitations they
-              may encounter.
-            </p>
-
-            <p>
-              My journey is still developing, and I recognize that there is
-              much more to learn. I am committed to growing through education,
-              practical projects, and new experiences. For me, progress means
-              not only achieving personal goals, but also using what I learn
-              to create useful solutions and make a positive difference in my
-              community and beyond.
-            </p>
+              <article className="about-story-block">
+                <span>06 / Purpose</span>
+                <p>
+                  I want to combine science and technology to solve meaningful
+                  problems, contribute to progress in Ethiopia, and encourage young
+                  people from rural communities to pursue knowledge and opportunity.
+                </p>
+              </article>
+            </div>
           </div>
 
           <aside className="about-facts-panel">
