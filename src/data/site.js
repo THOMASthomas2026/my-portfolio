@@ -1,7 +1,7 @@
 export const site = {
   name: "Thomas Tadege Eshibel",
   shortName: "Thomas Tadege",
-  title: "Aspiring Full-Stack Developer & Space Science Student",
+  title: "Full-Stack Developer & Second-Year Space Science Student",
   school: "Shaggar Institute of Technology",
   department: "Space Science",
   email: "thomas.t.eshibel@gmail.com",
@@ -18,15 +18,77 @@ export const site = {
 };
 
 export const navItems = [
-  { label: "Home", path: "#home" },
-  { label: "About", path: "#about" },
-  { label: "Skills", path: "#skills" },
-  { label: "Projects", path: "#projects" },
-  { label: "Learning", path: "#learning" },
-  { label: "Contact", path: "#contact" }
+  { label: "Home", path: "/" },
+  { label: "About", path: "/about" },
+  { label: "Journey", path: "/journey" },
+  { label: "Academic", path: "/academic" },
+  { label: "Skills", path: "/skills" },
+  { label: "Projects", path: "/projects" },
+  { label: "Vision", path: "/vision" },
+  { label: "Contact", path: "/contact" }
 ];
 
 export const projects = [
+  {
+    title: "English Arena",
+    type: "Web Learning Platform",
+    status: "Live application",
+    description:
+      "An English learning and interactive quiz platform designed to help Grade 12 students practice English through structured exercises and quizzes.",
+    problem:
+      "Grade 12 students need accessible ways to review English concepts and practice through active question-based learning.",
+    approach:
+      "The platform presents learning and quiz activities through a browser-based interface designed for regular practice.",
+    technologies: ["HTML", "CSS", "JavaScript", "Web Development"],
+    live: "https://english-arena.netlify.app/",
+    github: "https://github.com/THOMASthomas2026/english-arena",
+    learned:
+      "Building a focused educational interface and organizing learning content into interactive quiz experiences."
+  },
+  {
+    title: "EquipmentCare",
+    type: "Academic Team Project",
+    status: "Academic application — implementation in progress",
+    description:
+      "An equipment maintenance and repair management system for organizing maintenance records, repair work, and equipment information.",
+    problem:
+      "Equipment maintenance information can become difficult to track without a structured system for records and work progress.",
+    approach:
+      "The academic team project uses a JavaFX desktop interface with Java, Maven, and SQLite to organize application data.",
+    technologies: ["Java", "JavaFX", "Maven", "SQLite"],
+    github: "https://github.com/THOMASthomas2026/EquipmentCare-Development",
+    learned:
+      "Applying object-oriented development, desktop interface design, Maven project structure, and relational data storage in a team project."
+  },
+  {
+    title: "Aksum Orbit / LunarBase",
+    type: "Space Mission Simulation",
+    status: "Prototype / in development",
+    description:
+      "A space exploration and lunar mission simulation project involving mission planning, visualization, and research-based mission data.",
+    problem:
+      "Mission planning concepts can be difficult to understand without a visual system for connecting mission stages, resources, and research information.",
+    approach:
+      "The project explores mission simulation and data visualization concepts as an evolving learning and prototyping effort.",
+    technologies: ["Mission planning", "Data visualization", "Research-based data"],
+    learned:
+      "Connecting space-related concepts with software modeling and interactive presentation."
+  },
+  {
+    title: "LearnHub",
+    type: "Full-Stack Learning Project",
+    status: "Learning and development project",
+    description:
+      "A full-stack learning and development project for exploring structured learning experiences and connected application architecture.",
+    problem:
+      "Learning software development is more meaningful when concepts are exercised inside a complete application.",
+    approach:
+      "The project is being developed with React on the frontend and Node.js, Express, and PostgreSQL for application and data services.",
+    technologies: ["React", "Node.js", "Express", "PostgreSQL"],
+    github: "https://github.com/THOMASthomas2026/LearnHub",
+    learned:
+      "Connecting frontend interfaces with backend APIs and relational data in a full-stack development workflow."
+  },
   {
     title: "Thomas Tadege Personal Portfolio",
     type: "Personal Project",

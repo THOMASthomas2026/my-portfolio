@@ -8,6 +8,7 @@ function ProjectCard({ project }) {
     <article className="project-card">
       <div className="project-head">
         <span className="project-type">{project.type}</span>
+        {project.status && <div className="project-context"><span>Status</span><strong>{project.status}</strong></div>}
         {project.for && <div className="project-context"><span>For</span><strong>{project.for}</strong></div>}
         <h2>{project.title}</h2>
         <p>{project.description}</p>
@@ -57,6 +58,17 @@ function ProjectCard({ project }) {
             rel="noreferrer"
           >
             Open project
+          </a>
+        )}
+
+        {project.github && (
+          <a
+            className="button secondary small"
+            href={project.github}
+            target="_blank"
+            rel="noreferrer"
+          >
+            GitHub repository
           </a>
         )}
 

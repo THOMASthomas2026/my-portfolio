@@ -89,11 +89,12 @@ export default function Academic() {
           <div className="academic-story">
             <span className="section-label">SHAGGAR INSTITUTE OF TECHNOLOGY</span>
 
-            <h2>Space Science · First Year Completed</h2>
+            <h2>Second-Year BSc · Space Science</h2>
 
             <p className="lead-text">
-              I completed my first year at Shaggar Institute of Technology
-              with a first-year cumulative GPA of 3.93/4.00.
+              I am in my second year of the BSc Space Science programme at
+              Shaggar Institute of Technology. I completed my first year with
+              a cumulative GPA of 3.93/4.00.
             </p>
 
             <p>
@@ -123,7 +124,7 @@ export default function Academic() {
             <p>First-year cumulative GPA</p>
 
             <span className="academic-status">
-              First Year Completed
+              Second-Year Student
             </span>
           </div>
         </div>
