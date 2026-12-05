@@ -3,21 +3,9 @@ import { site, navItems } from "../data/site";
 
 export default function Layout({ children, path, navigate }) {
 const [menuOpen, setMenuOpen] = useState(false);
-const [theme, setTheme] = useState(() => {
-try {
-const saved = localStorage.getItem("thomas-portfolio-theme");
-return saved === "light" ? "light" : "dark";
-} catch {
-return "dark";
-}
-});
-
 useEffect(() => {
-document.documentElement.dataset.theme = theme;
-try {
-localStorage.setItem("thomas-portfolio-theme", theme);
-} catch {}
-}, [theme]);
+document.documentElement.dataset.theme = "dark";
+}, []);
 
 const go = (href) => {
 setMenuOpen(false);
@@ -29,38 +17,22 @@ return (
 <header className="site-header">
 <div className="container nav-container">
 <button className="brand" onClick={() => go("/")} aria-label="Go to home">
-<img src="/images/thomas-profile.jpg" alt="Thomas Tadege" className="brand-photo" />
 <span className="brand-text">
-<strong>Thomas Tadege</strong>
-<small>Space Science · Full-Stack Development</small>
+<strong>TT</strong>
 </span>
 </button>
-
-      <button
-        className={`theme-toggle ${theme === "light" ? "is-light" : "is-dark"}`}
-        type="button"
-        role="switch"
-        aria-checked={theme === "light"}
-        onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
-        aria-label={theme === "dark" ? "Switch to light mode" : "Switch to dark mode"}
-        title={theme === "dark" ? "Switch to light mode" : "Switch to dark mode"}
-      >
-        <span className="theme-toggle-track-icon theme-toggle-moon" aria-hidden="true">☾</span>
-        <span className="theme-toggle-track-icon theme-toggle-sun" aria-hidden="true">☀</span>
-        <span className="theme-toggle-thumb" aria-hidden="true">
-          {theme === "dark" ? "☾" : "☀"}
-        </span>
-      </button>
 
       <button
         className="menu-button"
         onClick={() => setMenuOpen(!menuOpen)}
         aria-label="Toggle navigation"
+        aria-expanded={menuOpen}
+        aria-controls="primary-navigation"
       >
-        ☰
+        <span></span><span></span>
       </button>
 
-      <nav className={menuOpen ? "main-nav open" : "main-nav"}>
+      <nav id="primary-navigation" className={menuOpen ? "main-nav open" : "main-nav"} aria-label="Primary navigation">
         {navItems.map((item) => (
           <a
             key={item.path}

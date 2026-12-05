@@ -18,14 +18,12 @@ export const site = {
 };
 
 export const navItems = [
-  { label: "Home", path: "/" },
-  { label: "About", path: "/about" },
-  { label: "Journey", path: "/journey" },
-  { label: "Academic", path: "/academic" },
-  { label: "Skills", path: "/skills" },
-  { label: "Projects", path: "/projects" },
-  { label: "Vision", path: "/vision" },
-  { label: "Contact", path: "/contact" }
+  { label: "Home", path: "#home" },
+  { label: "About", path: "#about" },
+  { label: "Skills", path: "#skills" },
+  { label: "Projects", path: "#projects" },
+  { label: "Learning", path: "#learning" },
+  { label: "Contact", path: "#contact" }
 ];
 
 export const projects = [

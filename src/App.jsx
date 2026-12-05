@@ -37,10 +37,29 @@ export default function App() {
     };
 
     window.addEventListener("popstate", handlePopState);
+    if (window.location.hash) {
+      window.setTimeout(() => {
+        document.querySelector(window.location.hash)?.scrollIntoView();
+      }, 100);
+    }
     return () => window.removeEventListener("popstate", handlePopState);
   }, []);
 
   const navigate = (to) => {
+    if (to.startsWith("#")) {
+      if (path !== "/") {
+        window.history.pushState({}, "", "/" + to);
+        setPath("/");
+        window.setTimeout(() => {
+          document.querySelector(to)?.scrollIntoView({ behavior: "smooth" });
+        }, 50);
+      } else {
+        document.querySelector(to)?.scrollIntoView({ behavior: "smooth" });
+        window.history.replaceState({}, "", "/" + to);
+      }
+      return;
+    }
+
     if (to === path) {
       window.scrollTo({ top: 0, behavior: "smooth" });
       return;
