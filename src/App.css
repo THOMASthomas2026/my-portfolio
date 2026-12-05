@@ -1771,3 +1771,6 @@ main { overflow: hidden; }
   }
 }
 
+
+/* Slightly raise SECURITY orbit label */
+.orbit-label-security { bottom: 12px; }
