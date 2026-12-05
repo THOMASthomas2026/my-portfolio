@@ -56,8 +56,9 @@ export default function Contact() {
     const form = e.currentTarget;
     const formData = new FormData(form);
 
-    formData.append("access_key", "f266a8fb-eeb5-4790-8818-0e18cc0a0191");
-    formData.append("subject", "New Contact Message ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Thomas Tadege Portfolio");
+    const accessKey = import.meta.env.VITE_WEB3FORMS_ACCESS_KEY || "f266a8fb-eeb5-4790-8818-0e18cc0a0191";
+    formData.append("access_key", accessKey);
+    formData.append("subject", "New Contact Message — Thomas Tadege Portfolio");
     formData.append("from_name", "Thomas Tadege Portfolio");
 
     try {

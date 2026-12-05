@@ -52,6 +52,14 @@ Optional LinkedIn configuration:
 VITE_LINKEDIN_URL=https://linkedin.com/in/your-profile
 ```
 
+Optional Web3Forms contact form configuration:
+
+```bash
+VITE_WEB3FORMS_ACCESS_KEY=your-web3forms-access-key-here
+```
+
+If this is missing, the hardcoded fallback key will be used.
+
 If this is missing or invalid, the LinkedIn link stays disabled until a valid URL is provided.
 
 ## Deployment
