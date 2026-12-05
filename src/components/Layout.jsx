@@ -3,9 +3,21 @@ import { site, navItems } from "../data/site";
 
 export default function Layout({ children, path, navigate }) {
 const [menuOpen, setMenuOpen] = useState(false);
+const [theme, setTheme] = useState(() => {
+  try {
+    return localStorage.getItem("thomas-portfolio-theme") === "light" ? "light" : "dark";
+  } catch {
+    return "dark";
+  }
+});
+
 useEffect(() => {
-document.documentElement.dataset.theme = "dark";
-}, []);
+  document.documentElement.dataset.theme = theme;
+  document.documentElement.style.colorScheme = theme;
+  try {
+    localStorage.setItem("thomas-portfolio-theme", theme);
+  } catch {}
+}, [theme]);
 
 const go = (href) => {
 setMenuOpen(false);
@@ -22,6 +34,21 @@ return (
 </span>
 </button>
 
+      <div className="nav-actions">
+      <button
+        className="theme-toggle"
+        type="button"
+        role="switch"
+        aria-checked={theme === "light"}
+        aria-label={`Switch to ${theme === "dark" ? "light" : "dark"} theme`}
+        title={`Switch to ${theme === "dark" ? "light" : "dark"} theme`}
+        onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
+      >
+        <span className="theme-icon moon" aria-hidden="true">☾</span>
+        <span className="theme-icon sun" aria-hidden="true">☀</span>
+        <span className="theme-toggle-knob" aria-hidden="true"></span>
+      </button>
+
       <button
         className="menu-button"
         onClick={() => setMenuOpen(!menuOpen)}
@@ -31,6 +58,7 @@ return (
       >
         <span></span><span></span>
       </button>
+      </div>
 
       <nav id="primary-navigation" className={menuOpen ? "main-nav open" : "main-nav"} aria-label="Primary navigation">
         {navItems.map((item) => (

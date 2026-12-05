@@ -30,6 +30,22 @@ export const navItems = [
 
 export const projects = [
   {
+    title: "Personal Fitness Tracker",
+    type: "Fitness Web Application",
+    status: "Live application",
+    description:
+      "A personal fitness tracking web application with an organized interface for managing fitness-related activities.",
+    problem:
+      "Fitness information is easier to use when it is organized into one clear, accessible web interface.",
+    approach:
+      "The application provides a browser-based fitness tracking experience with a focused login and activity interface.",
+    technologies: ["Web application"],
+    live: "https://personal-fitness-tracker-drab.vercel.app/login.html",
+    github: "https://github.com/THOMASthomas2026/Personal-Fitness-Tracker",
+    learned:
+      "Presenting fitness-related information through an organized, accessible web interface."
+  },
+  {
     title: "English Arena",
     type: "Web Learning Platform",
     status: "Live application",

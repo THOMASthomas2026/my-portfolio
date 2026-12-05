@@ -4,6 +4,16 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      (() => {
+        try {
+          const saved = localStorage.getItem("thomas-portfolio-theme");
+          document.documentElement.dataset.theme = saved === "light" ? "light" : "dark";
+        } catch {
+          document.documentElement.dataset.theme = "dark";
+        }
+      })();
+    </script>
     <meta name="google-site-verification" content="jHxHxbX5rYg_MSaYlWUChNT9OkTPsjuxY1kHnwLAYa4" />
 
     <title>Thomas Tadege Eshibel | Full-Stack Developer</title>

@@ -6,6 +6,14 @@ function ProjectCard({ project }) {
 
   return (
     <article className="project-card">
+      <div className="project-visual" aria-hidden="true">
+        <div className="project-visual-grid"></div>
+        <div className="project-visual-orbit"></div>
+        <div className="project-visual-copy">
+          <span>{String(projects.indexOf(project) + 1).padStart(2, "0")}</span>
+          <strong>{project.title}</strong>
+        </div>
+      </div>
       <div className="project-head">
         <span className="project-type">{project.type}</span>
         {project.status && <div className="project-context"><span>Status</span><strong>{project.status}</strong></div>}
