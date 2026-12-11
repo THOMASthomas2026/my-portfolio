@@ -22,6 +22,7 @@ export const navItems = [
   { label: "About", path: "/about" },
   { label: "Journey", path: "/journey" },
   { label: "Academic", path: "/academic" },
+  { label: "Certificates", path: "/certificates" },
   { label: "Skills", path: "/skills" },
   { label: "Projects", path: "/projects" },
   { label: "Vision", path: "/vision" },

@@ -70,7 +70,7 @@ export default function Vision() {
     <>
       <PageTitle
         eyebrow="VISION"
-        title="Cybersecurity Engineer | Aspiring Black-Box Penetration Tester"
+        title="Cybersecurity Engineer | Learning and Aspiring Black-Hat Hacker"
         description="Combining scientific thinking, ethical hacking, and security research to build a safer digital future."
       />
 
@@ -87,7 +87,7 @@ export default function Vision() {
               <span className="section-label">LONG-TERM DIRECTION</span>
               <h2>Become a Cybersecurity Engineer without Leaving Science Behind.</h2>
             </div>
-            <p>Cybersecurity Engineer | Aspiring Black-Box Penetration Tester</p>
+            <p>Cybersecurity Engineer | Learning and Aspiring Black-Hat Hacker</p>
           </div>
 
           <div className="cyber-career-grid">
