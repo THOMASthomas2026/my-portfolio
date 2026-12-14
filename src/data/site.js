@@ -57,7 +57,7 @@ export const projects = [
     approach:
       "The platform presents learning and quiz activities through a browser-based interface designed for regular practice.",
     technologies: ["HTML", "CSS", "JavaScript", "Web Development"],
-    live: "https://english-arena.netlify.app/",
+    live: "https://english-arena-smoky.vercel.app/",
     github: "https://github.com/THOMASthomas2026/english-arena",
     learned:
       "Building a focused educational interface and organizing learning content into interactive quiz experiences."
@@ -88,6 +88,7 @@ export const projects = [
     approach:
       "The project explores mission simulation and data visualization concepts as an evolving learning and prototyping effort.",
     technologies: ["Mission planning", "Data visualization", "Research-based data"],
+    live: "https://aksum-orbit.pages.dev/",
     learned:
       "Connecting space-related concepts with software modeling and interactive presentation."
   },
