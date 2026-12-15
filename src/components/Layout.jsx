@@ -25,7 +25,7 @@ navigate(href);
 };
 
 return (
-<div className="site-shell">
+<div className={`site-shell ${path === "/learnhub" ? "learnhub-shell" : ""}`}>
 <header className="site-header">
 <div className="container nav-container">
 <button className="brand" onClick={() => go("/")} aria-label="Go to home">

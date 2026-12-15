@@ -48,15 +48,38 @@ const reasons = [
 export default function Contact() {
 
   const [status, setStatus] = React.useState("idle");
+  const [errorMessage, setErrorMessage] = React.useState("");
+  const [isSubmitting, setIsSubmitting] = React.useState(false);
 
   const handleSubmit = async (e) => {
     e.preventDefault();
     setStatus("sending");
+    setErrorMessage("");
+    setIsSubmitting(true);
 
     const form = e.currentTarget;
     const formData = new FormData(form);
 
-    const accessKey = import.meta.env.VITE_WEB3FORMS_ACCESS_KEY || "f266a8fb-eeb5-4790-8818-0e18cc0a0191";
+    const name = formData.get("name");
+    const email = formData.get("email");
+    const message = formData.get("message");
+
+    if (!name || !email || !message) {
+      setStatus("error");
+      setErrorMessage("Please fill in all required fields before sending.");
+      setIsSubmitting(false);
+      return;
+    }
+
+    const accessKey = import.meta.env.VITE_WEB3FORMS_ACCESS_KEY;
+
+    if (!accessKey) {
+      setStatus("error");
+      setErrorMessage("Contact form is not configured. Please email me directly instead.");
+      setIsSubmitting(false);
+      return;
+    }
+
     formData.append("access_key", accessKey);
     formData.append("subject", "New Contact Message — Thomas Tadege Portfolio");
     formData.append("from_name", "Thomas Tadege Portfolio");
@@ -74,9 +97,13 @@ export default function Contact() {
         form.reset();
       } else {
         setStatus("error");
+        setErrorMessage(data.message || "The message could not be delivered. Please try again or email me directly.");
       }
     } catch {
       setStatus("error");
+      setErrorMessage("Unable to connect to the messaging service. Please try again or email me directly.");
+    } finally {
+      setIsSubmitting(false);
     }
   };
 
@@ -512,10 +539,11 @@ export default function Contact() {
                 <button
                   type="submit"
                   className="contact-submit"
+                  disabled={isSubmitting}
                 >
 
                   <span>
-                    Send message
+                    {isSubmitting ? "Sending…" : "Send message"}
                   </span>
 
                   <strong>
@@ -523,6 +551,13 @@ export default function Contact() {
                   </strong>
 
                 </button>
+
+                {errorMessage && (
+                  <div className="form-error-message" role="alert">
+                    <strong>Message could not be sent</strong>
+                    <small>{errorMessage}</small>
+                  </div>
+                )}
 
 
                 {status === "success" ? (
@@ -536,13 +571,6 @@ export default function Contact() {
                         Thank you for reaching out. Your message has been delivered.
                       </small>
                     </div>
-                  </div>
-                ) : status === "error" ? (
-                  <div className="form-error-message" role="alert">
-                    <strong>Message could not be sent</strong>
-                    <small>
-                      Please try again or email me directly.
-                    </small>
                   </div>
                 ) : (
                   <small className="form-note">

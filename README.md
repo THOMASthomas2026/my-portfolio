@@ -58,7 +58,7 @@ Optional Web3Forms contact form configuration:
 VITE_WEB3FORMS_ACCESS_KEY=your-web3forms-access-key-here
 ```
 
-If this is missing, the hardcoded fallback key will be used.
+This variable is **required** for the contact form to work. Without it, form submissions will fail and visitors will be directed to email you directly.
 
 If this is missing or invalid, the LinkedIn link stays disabled until a valid URL is provided.
 
@@ -71,6 +71,18 @@ Recommended settings:
 - Build command: npm run build
 - Output directory: dist
 - Node version: 18 or newer
+
+### Cloudflare Pages environment variables
+
+For the contact form to work in production, add the following variable in your Cloudflare Pages dashboard:
+
+**Settings → Environment variables → Production**
+
+| Variable | Value |
+|----------|-------|
+| `VITE_WEB3FORMS_ACCESS_KEY` | Your Web3Forms access key (from Web3Forms dashboard) |
+
+Do not commit real keys to the repository. Use `.env.example` as a template for local development.
 
 ## How to update portfolio content
 

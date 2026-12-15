@@ -1,4 +1,4 @@
-﻿import React, { useEffect, useState } from "react";
+import React, { useEffect, useState } from "react";
 import "./App.css";
 import Layout from "./components/Layout";
 
@@ -11,6 +11,7 @@ import Projects from "./pages/Projects";
 import Vision from "./pages/Vision";
 import Contact from "./pages/Contact";
 import Certificates from "./pages/Certificates";
+import LearnHub from "./pages/LearnHub";
 
 const routes = {
   "/": Home,
@@ -21,7 +22,8 @@ const routes = {
   "/projects": Projects,
   "/vision": Vision,
   "/contact": Contact,
-  "/certificates": Certificates
+  "/certificates": Certificates,
+  "/learnhub": LearnHub
 };
 
 export default function App() {
