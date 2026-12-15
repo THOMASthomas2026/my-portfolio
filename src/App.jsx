@@ -10,6 +10,7 @@ import Skills from "./pages/Skills";
 import Projects from "./pages/Projects";
 import Vision from "./pages/Vision";
 import Contact from "./pages/Contact";
+import Certificates from "./pages/Certificates";
 
 const routes = {
   "/": Home,
@@ -19,7 +20,8 @@ const routes = {
   "/skills": Skills,
   "/projects": Projects,
   "/vision": Vision,
-  "/contact": Contact
+  "/contact": Contact,
+  "/certificates": Certificates
 };
 
 export default function App() {
