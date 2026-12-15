@@ -351,7 +351,7 @@ main { overflow: hidden; }
   color: var(--text);
   font: 700 clamp(118px, 13vw, 190px)/.72 "Space Grotesk", sans-serif;
   letter-spacing: -.09em;
-  text-transform: uppercase;
+  text-transform: none;
   white-space: nowrap;
 }
 .editorial-script {
