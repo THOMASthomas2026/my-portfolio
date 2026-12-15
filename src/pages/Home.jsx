@@ -34,7 +34,7 @@ export default function Home({ navigate }) {
           <div className="editorial-copy">
             <p className="editorial-role"><span></span> Full-Stack Developer</p>
             <h1 id="hero-title">
-              THOMAS T.<br />ESHIBEL
+              Hi, I’m Thomas
             </h1>
           </div>
 
